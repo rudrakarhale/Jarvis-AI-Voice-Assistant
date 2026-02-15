@@ -62,7 +62,7 @@ Environment - Virtual Environment (venv)
 Installation
 
 1. Clone Repository
-   git clone https://github.com/yourusername/J.A.R.V.I.S.git
+   git clone https://github.com/rudrakarhale/J.A.R.V.I.S.git
 cd J.A.R.V.I.S
 
 2. Create Virtual Environment
